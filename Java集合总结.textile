@@ -1,4 +1,0 @@
-1.Java集合总述
-  1.1在集合框架的类继承体系中，最顶层有两个接口：collection和Map
-     Collection表示一组纯数据
-     Map表示一组key-value对
